@@ -97,7 +97,7 @@ install_skills() {
 install_mcp() {
   [[ "$SKIP_MCP" == "1" ]] && return
   echo "Installing MCP modules..."
-  local modules=(local-analysis-mcp nsfc-mcp cn-academic-search-mcp wind-cn-mcp econ-image-mcp)
+  local modules=(mgmt-paper-local-analysis-mcp mgmt-paper-nsfc-mcp mgmt-paper-cn-academic-search-mcp mgmt-paper-cn-finance-data-mcp mgmt-paper-research-visuals-mcp)
   local module package_spec
   for module in "${modules[@]}"; do
     [[ -f "$ROOT/$module/pyproject.toml" ]] || continue
@@ -105,7 +105,7 @@ install_mcp() {
     package_spec="$ROOT/$module"
     if [[ "$WITH_DEV" == "1" ]]; then
       package_spec="$ROOT/$module[dev]"
-      [[ "$module" == "local-analysis-mcp" ]] && package_spec="$ROOT/$module[dev,plot]"
+      [[ "$module" == "mgmt-paper-local-analysis-mcp" ]] && package_spec="$ROOT/$module[dev,plot]"
     fi
     run "$ROOT/$module/.venv/bin/python" -m pip install -e "$package_spec"
   done

@@ -2,7 +2,7 @@
 
 ## Local Execution
 
-`local-analysis-mcp` can run local Python scripts, Stata do-files, and SPSS syntax files. Treat it as a local execution bridge, not a sandbox.
+`mgmt-paper-local-analysis-mcp` can run local Python scripts, Stata do-files, and SPSS syntax files. Treat it as a local execution bridge, not a sandbox.
 
 Safety defaults:
 

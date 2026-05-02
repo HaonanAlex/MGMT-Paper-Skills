@@ -7,31 +7,39 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 MCP_MODULES = {
-    "local-analysis-mcp": {
+    "mgmt-paper-local-analysis-mcp": {
         "env": {
             "LOCAL_ANALYSIS_ALLOW_ROOTS": str(ROOT),
             "LOCAL_ANALYSIS_AUDIT_LOG": str(ROOT / "build" / "local-analysis-audit.jsonl"),
         }
     },
-    "nsfc-mcp": {"env": {}},
-    "cn-academic-search-mcp": {
+    "mgmt-paper-nsfc-mcp": {"env": {}},
+    "mgmt-paper-cn-academic-search-mcp": {
         "env": {
             "WANFANG_TOKEN": "",
             "CQVIP_TOKEN": "",
             "CNKI_TOKEN": "",
         }
     },
-    "wind-cn-mcp": {
+    "mgmt-paper-cn-finance-data-mcp": {
         "env": {
             "TUSHARE_TOKEN": "",
         }
     },
-    "econ-image-mcp": {
+    "mgmt-paper-research-visuals-mcp": {
         "env": {
             "OPENAI_API_KEY": "",
             "REPLICATE_API_TOKEN": "",
         }
     },
+}
+
+PYTHON_MODULES = {
+    "mgmt-paper-local-analysis-mcp": "local_analysis_mcp",
+    "mgmt-paper-nsfc-mcp": "nsfc_mcp",
+    "mgmt-paper-cn-academic-search-mcp": "cn_academic_search_mcp",
+    "mgmt-paper-cn-finance-data-mcp": "wind_cn_mcp",
+    "mgmt-paper-research-visuals-mcp": "econ_image_mcp",
 }
 
 
@@ -40,7 +48,7 @@ def command_for(module: str) -> list[str]:
     script = module_root / ".venv" / "bin" / module
     if script.exists():
         return [str(script)]
-    return ["python3", "-m", module.replace("-", "_")]
+    return ["python3", "-m", PYTHON_MODULES[module]]
 
 
 def main() -> int:
@@ -60,4 +68,3 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
-

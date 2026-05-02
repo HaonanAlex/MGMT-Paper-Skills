@@ -1,8 +1,0 @@
-{
-  "mcpServers": {
-    "local-analysis-mcp": {
-      "command": "python3",
-      "args": ["-m", "local_analysis_mcp"]
-    }
-  }
-}

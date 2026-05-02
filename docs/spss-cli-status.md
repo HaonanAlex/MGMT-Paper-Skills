@@ -7,7 +7,7 @@ Current local check:
 
 What is solved:
 
-- `local-analysis-mcp` can run SPSS syntax through an explicitly supplied executable path.
+- `mgmt-paper-local-analysis-mcp` can run SPSS syntax through an explicitly supplied executable path.
 - The test suite includes a simulated SPSS executable smoke test, so command construction, allowlist handling, and execution plumbing are verified.
 - `mgmt-paper-spss/scripts/check_spss_cli.py` gives a clear check for real IBM SPSS Statistics installations.
 

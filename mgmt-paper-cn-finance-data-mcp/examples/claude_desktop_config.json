@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mgmt-paper-cn-finance-data-mcp": {
+      "command": "/ABSOLUTE/PATH/TO/mgmt-paper-cn-finance-data-mcp/.venv/bin/mgmt-paper-cn-finance-data-mcp",
+      "args": [],
+      "env": {
+        "TUSHARE_TOKEN": "your-40-char-tushare-token"
+      }
+    }
+  }
+}

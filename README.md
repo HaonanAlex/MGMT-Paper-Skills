@@ -54,30 +54,30 @@ The installer symlinks all skills into `~/.codex/skills` and `~/.claude/skills`,
 
 ## Modules / 模块
 
-| Module | Purpose |
-| --- | --- |
-| `mgmt-paper-writing` | Chinese economics/management writing scaffolds, abstracts, introductions, results, and referee responses. |
-| `mgmt-paper-manuscript-package` | Manuscript material inventory, structure defense, chapter drafting, integrated revision, and presubmission package assembly. |
-| `mgmt-paper-project-management` | Paper project boards, milestones, weekly plans, risk registers, collaboration tasks, and version-freeze checklists. |
-| `mgmt-paper-reviewer-simulation` | Strict top-journal reviewer simulation with editor decision, reviewer reports, fatal risks, and revision strategy. |
-| `mgmt-paper-style-benchmark` | Top-journal style benchmarking for language, structure, paragraphs, formatting, figures, and submission polish. |
-| `mgmt-paper-grants` | General grant proposal workflows for domestic and international funding applications. |
-| `mgmt-paper-nsfc` | NSFC-specific proposal writing, budget, structure, and reviewer-risk checks. |
-| `mgmt-paper-causal-methods` | DiD, IV, RDD, PSM, synthetic control methods with Stata/R/Python notes. |
-| `mgmt-paper-data-cleaning` | CSMAR data cleaning conventions and Stata/R/Python starter code. |
-| `mgmt-paper-publication-figures` | Chinese-journal figure and table conventions with matplotlib templates. |
-| `mgmt-paper-charts` | Economics/finance/management chart recipes across Stata, R, and Python. |
-| `mgmt-paper-tables` | Regression table conventions and templates across Stata, R, and Python. |
-| `mgmt-paper-spss` | SPSS syntax templates for survey, experiment, reliability, EFA, regression, mediation, moderation, and logistic models. |
-| `mgmt-paper-journal-figures` | UTD 24, Nature-style, and Chinese-journal figure quality gates and templates. |
-| `mgmt-paper-qualitative` | Gioia, grounded theory, thematic analysis, interviews, codebooks, and NVivo/MAXQDA/ATLAS.ti workflows. |
-| `mgmt-paper-mixed-methods` | Joint displays, qual-to-quant hypothesis building, quant-to-qual mechanism interpretation, and idea-to-story-to-paper workflows. |
-| `mgmt-paper-diagrams` | Research workflow diagrams, DAGs, PRISMA, hypothesis trees, and GraphML export. |
-| `local-analysis-mcp` | Local MCP bridge for Python, Stata, SPSS, runtime detection, safety-scoped execution, audit logs, and figure rendering. |
-| `nsfc-mcp` | MCP server for NSFC public project data. |
-| `cn-academic-search-mcp` | MCP server skeleton for CNKI/Wanfang/CQVIP-style academic search providers. |
-| `wind-cn-mcp` | MCP server skeleton for Wind/iFinD/Choice/Tushare-style Chinese finance data providers. |
-| `econ-image-mcp` | MCP server skeleton for academic concept visuals, graphical abstracts, and research diagrams. |
+| Name | Package | Purpose |
+| --- | --- | --- |
+| MGMT - Paper - Writing | `mgmt-paper-writing` | Chinese economics/management writing scaffolds, abstracts, introductions, results, and referee responses. |
+| MGMT - Paper - Manuscript Package | `mgmt-paper-manuscript-package` | Manuscript material inventory, structure defense, chapter drafting, integrated revision, and presubmission package assembly. |
+| MGMT - Paper - Project Management | `mgmt-paper-project-management` | Paper project boards, milestones, weekly plans, risk registers, collaboration tasks, and version-freeze checklists. |
+| MGMT - Paper - Reviewer Simulation | `mgmt-paper-reviewer-simulation` | Strict top-journal reviewer simulation with editor decision, reviewer reports, fatal risks, and revision strategy. |
+| MGMT - Paper - Style Benchmark | `mgmt-paper-style-benchmark` | Top-journal style benchmarking for language, structure, paragraphs, formatting, figures, and submission polish. |
+| MGMT - Paper - Grants | `mgmt-paper-grants` | General grant proposal workflows for domestic and international funding applications. |
+| MGMT - Paper - NSFC | `mgmt-paper-nsfc` | NSFC-specific proposal writing, budget, structure, and reviewer-risk checks. |
+| MGMT - Paper - Causal Methods | `mgmt-paper-causal-methods` | DiD, IV, RDD, PSM, synthetic control methods with Stata/R/Python notes. |
+| MGMT - Paper - Data Cleaning | `mgmt-paper-data-cleaning` | CSMAR data cleaning conventions and Stata/R/Python starter code. |
+| MGMT - Paper - Publication Figures | `mgmt-paper-publication-figures` | Chinese-journal figure and table conventions with matplotlib templates. |
+| MGMT - Paper - Charts | `mgmt-paper-charts` | Economics/finance/management chart recipes across Stata, R, and Python. |
+| MGMT - Paper - Tables | `mgmt-paper-tables` | Regression table conventions and templates across Stata, R, and Python. |
+| MGMT - Paper - SPSS | `mgmt-paper-spss` | SPSS syntax templates for survey, experiment, reliability, EFA, regression, mediation, moderation, and logistic models. |
+| MGMT - Paper - Journal Figures | `mgmt-paper-journal-figures` | UTD 24, Nature-style, and Chinese-journal figure quality gates and templates. |
+| MGMT - Paper - Qualitative | `mgmt-paper-qualitative` | Gioia, grounded theory, thematic analysis, interviews, codebooks, and NVivo/MAXQDA/ATLAS.ti workflows. |
+| MGMT - Paper - Mixed Methods | `mgmt-paper-mixed-methods` | Joint displays, qual-to-quant hypothesis building, quant-to-qual mechanism interpretation, and idea-to-story-to-paper workflows. |
+| MGMT - Paper - Diagrams | `mgmt-paper-diagrams` | Research workflow diagrams, DAGs, PRISMA, hypothesis trees, and GraphML export. |
+| MGMT - Paper - Local Analysis MCP | `mgmt-paper-local-analysis-mcp` | Safety-scoped MCP bridge for Python, Stata, SPSS, runtime detection, audit logs, and figure rendering. |
+| MGMT - Paper - NSFC MCP | `mgmt-paper-nsfc-mcp` | MCP server for NSFC public project data. |
+| MGMT - Paper - CN Academic Search MCP | `mgmt-paper-cn-academic-search-mcp` | MCP adapter for CNKI/Wanfang/CQVIP-style academic search providers. |
+| MGMT - Paper - CN Finance Data MCP | `mgmt-paper-cn-finance-data-mcp` | MCP adapter for Wind/iFinD/Choice/Tushare-style Chinese finance data providers. |
+| MGMT - Paper - Research Visuals MCP | `mgmt-paper-research-visuals-mcp` | MCP adapter for academic concept visuals, graphical abstracts, and research diagrams. |
 
 ## Demo / 端到端示例
 
@@ -100,9 +100,9 @@ The installer symlinks all skills into `~/.codex/skills` and `~/.claude/skills`,
 
 ## Local Execution Safety / 本地执行安全
 
-`local-analysis-mcp` refuses to execute files outside `LOCAL_ANALYSIS_ALLOW_ROOTS`.
+`mgmt-paper-local-analysis-mcp` refuses to execute files outside `LOCAL_ANALYSIS_ALLOW_ROOTS`.
 
-`local-analysis-mcp` 默认拒绝执行允许目录之外的脚本、工作目录和图表输出。
+`mgmt-paper-local-analysis-mcp` 默认拒绝执行允许目录之外的脚本、工作目录和图表输出。
 
 ```bash
 export LOCAL_ANALYSIS_ALLOW_ROOTS="/path/to/your/research/project"

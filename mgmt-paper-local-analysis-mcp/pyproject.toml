@@ -1,0 +1,29 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mgmt-paper-local-analysis-mcp"
+version = "0.1.0"
+description = "MGMT - Paper - Local Analysis MCP: safety-scoped Python, Stata, SPSS, audit-log, and figure-rendering workflows."
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+authors = [{ name = "MGMT-Paper-Skills Contributors" }]
+keywords = ["mcp", "stata", "spss", "python", "research", "analysis", "figures"]
+dependencies = ["mcp>=1.2.0", "pydantic>=2.6"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.8", "numpy>=1.24"]
+dev = ["pytest>=8.0", "pytest-asyncio>=0.23"]
+
+[project.scripts]
+mgmt-paper-local-analysis-mcp = "local_analysis_mcp.__main__:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/local_analysis_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+addopts = "-ra"

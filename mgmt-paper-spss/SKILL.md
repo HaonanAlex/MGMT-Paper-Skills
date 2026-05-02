@@ -39,7 +39,7 @@ SPSS 适合问卷、实验、心理测量、组织行为和营销研究中的常
 
 ## 与本地 MCP 串联
 
-若安装了 `local-analysis-mcp`，可以让 Codex/Claude 检测本机 SPSS，并运行已有 `.sps` 文件。不要运行来源不明的语法文件。
+若安装了 `mgmt-paper-local-analysis-mcp`，可以让 Codex/Claude 检测本机 SPSS，并运行已有 `.sps` 文件。不要运行来源不明的语法文件。
 
 本机 SPSS 命令行验收：
 
