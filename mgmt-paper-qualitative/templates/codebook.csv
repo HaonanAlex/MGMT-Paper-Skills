@@ -1,0 +1,4 @@
+code_id,level,code_name,definition,inclusion_rule,exclusion_rule,example_quote_id,notes
+FOC001,first_order,informant_term_example,Close-to-data phrase used by participants,Use when quote describes concrete episode,Do not use for abstract interpretation,Q001,
+SOT001,second_order,theoretical_theme_example,Analyst-level theme connecting first-order codes,Use when multiple first-order codes share mechanism,Do not use for isolated quote,Q014,
+AGD001,aggregate_dimension,aggregate_dimension_example,High-level theoretical dimension,Use only when theme advances contribution,Do not use as generic bucket,Q027,

@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install Python test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install pytest matplotlib numpy scipy pandas networkx pydantic "mcp>=1.2.0"
+          for project in */pyproject.toml; do
+            dir="$(dirname "$project")"
+            python -m pip install -e "$dir[dev]" || python -m pip install -e "$dir"
+          done
+      - name: Validate structure
+        run: python scripts/validate_workspace.py --strict-release
+      - name: Run tests
+        run: python scripts/validate_workspace.py --run-tests
+

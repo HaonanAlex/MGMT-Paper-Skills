@@ -1,0 +1,3 @@
+claim_id,claim_text,evidence_type,source_id,quote_id,case,phase,trust_level,alternative_explanation
+C001,Mechanism claim,interview,INT001,Q001,Case A,Phase 1,T2,
+C002,Boundary condition,archive,DOC003,,Case B,Phase 2,T1,

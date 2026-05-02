@@ -1,0 +1,30 @@
+name: Skill request
+description: Suggest a new research skill, method workflow, or journal pack.
+title: "[Skill]: "
+labels: ["skill", "enhancement"]
+body:
+  - type: input
+    id: field
+    attributes:
+      label: Research field
+      placeholder: Strategy, OB, IS, marketing, finance, operations
+    validations:
+      required: true
+  - type: textarea
+    id: workflow
+    attributes:
+      label: Workflow to support
+      description: What should the skill help a researcher do?
+    validations:
+      required: true
+  - type: textarea
+    id: artifacts
+    attributes:
+      label: Expected artifacts
+      placeholder: SKILL.md, templates, references, tests, demo data
+  - type: textarea
+    id: integrity
+    attributes:
+      label: Research integrity risks
+      placeholder: Citation risk, data licensing, overclaiming, local software requirements
+

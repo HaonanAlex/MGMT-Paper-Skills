@@ -1,0 +1,6 @@
+risk,trigger,impact,probability,owner,mitigation,deadline,status
+Contribution unclear,readers cannot state novelty,high,medium,,rewrite contribution table,,open
+Identification weak,alternative explanation survives,high,medium,,add robustness or narrow claim,,open
+Data delay,raw data unavailable,medium,medium,,define fallback dataset,,open
+Coauthor bottleneck,feedback delayed,medium,medium,,schedule decision meeting,,open
+Submission package incomplete,files missing at deadline,high,low,,run package checklist,,open

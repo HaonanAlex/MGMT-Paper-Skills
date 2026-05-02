@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "MGMT-Paper-Skills / 管研智序 Skills"
+message: "If this workbench supports your research workflow, please cite the repository."
+type: software
+authors:
+  - family-names: "MGMT-Paper-Skills Contributors"
+version: "0.1.0"
+license: "Apache-2.0"
+abstract: "Practical Codex and Claude workflows plus local MCP adapters for management research."

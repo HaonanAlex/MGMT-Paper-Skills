@@ -1,0 +1,33 @@
+name: Bug report
+description: Report a reproducible problem in a skill, MCP module, installer, or template.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Describe the behavior and what you expected.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Run ...
+        2. Open ...
+        3. See ...
+    validations:
+      required: true
+  - type: input
+    id: module
+    attributes:
+      label: Module
+      placeholder: local-analysis-mcp, mgmt-paper-spss, mgmt-paper-mixed-methods
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or validation output
+      render: shell
+

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="420" viewBox="0 0 960 420" role="img" aria-label="MGMT-Paper-Skills workflow overview">
+  <rect width="960" height="420" fill="#ffffff"/>
+  <text x="42" y="48" font-family="Arial, sans-serif" font-size="26" font-weight="700" fill="#111827">MGMT-Paper-Skills / 管研智序 Skills</text>
+  <text x="42" y="78" font-family="Arial, sans-serif" font-size="14" fill="#4b5563">Practical, reviewable workflows for management research.</text>
+
+  <g font-family="Arial, sans-serif" font-size="14">
+    <rect x="42" y="125" width="135" height="72" rx="8" fill="#eef2ff" stroke="#4f46e5"/>
+    <text x="65" y="154" fill="#111827" font-weight="700">Idea</text>
+    <text x="65" y="177" fill="#374151">novelty, story</text>
+
+    <rect x="218" y="125" width="135" height="72" rx="8" fill="#ecfeff" stroke="#0891b2"/>
+    <text x="241" y="154" fill="#111827" font-weight="700">Evidence</text>
+    <text x="241" y="177" fill="#374151">literature, data</text>
+
+    <rect x="394" y="125" width="135" height="72" rx="8" fill="#f0fdf4" stroke="#16a34a"/>
+    <text x="417" y="154" fill="#111827" font-weight="700">Analysis</text>
+    <text x="417" y="177" fill="#374151">Python, Stata, SPSS</text>
+
+    <rect x="570" y="125" width="135" height="72" rx="8" fill="#fff7ed" stroke="#ea580c"/>
+    <text x="593" y="154" fill="#111827" font-weight="700">Figures</text>
+    <text x="593" y="177" fill="#374151">UTD, Nature-ready</text>
+
+    <rect x="746" y="125" width="135" height="72" rx="8" fill="#fdf2f8" stroke="#db2777"/>
+    <text x="769" y="154" fill="#111827" font-weight="700">Paper</text>
+    <text x="769" y="177" fill="#374151">review, polish</text>
+
+    <path d="M177 161 H218" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M353 161 H394" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M529 161 H570" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M705 161 H746" stroke="#6b7280" stroke-width="2" marker-end="url(#arrow)"/>
+  </g>
+
+  <g font-family="Arial, sans-serif" font-size="13" fill="#374151">
+    <rect x="42" y="250" width="260" height="90" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+    <text x="64" y="278" font-weight="700" fill="#111827">Skills</text>
+    <text x="64" y="304">writing, causal inference, qualitative, mixed methods</text>
+    <text x="64" y="326">tables, charts, grants, diagrams</text>
+
+    <rect x="350" y="250" width="260" height="90" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+    <text x="372" y="278" font-weight="700" fill="#111827">Local MCP</text>
+    <text x="372" y="304">allowlisted Python / Stata / SPSS execution</text>
+    <text x="372" y="326">audit log, dry-run, timeout guard</text>
+
+    <rect x="658" y="250" width="260" height="90" rx="8" fill="#f9fafb" stroke="#d1d5db"/>
+    <text x="680" y="278" font-weight="700" fill="#111827">Demo</text>
+    <text x="680" y="304">survey → SPSS → figure → coding → results</text>
+    <text x="680" y="326">reviewable, not overclaimed</text>
+  </g>
+
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L6,3 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+</svg>

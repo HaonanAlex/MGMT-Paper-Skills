@@ -1,0 +1,36 @@
+name: Research workflow request
+description: Propose an end-to-end management research workflow demo.
+title: "[Workflow]: "
+labels: ["workflow", "demo"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+      placeholder: What puzzle should the workflow help investigate?
+    validations:
+      required: true
+  - type: dropdown
+    id: method
+    attributes:
+      label: Primary method
+      options:
+        - Quantitative archival
+        - Survey / SPSS
+        - Experiment
+        - Qualitative / Gioia
+        - Mixed methods
+        - Figure / table production
+    validations:
+      required: true
+  - type: textarea
+    id: inputs
+    attributes:
+      label: Inputs
+      placeholder: Data files, software, journal target, desired output
+  - type: textarea
+    id: output
+    attributes:
+      label: Desired output
+      placeholder: Code, tables, figures, paper section, review checklist
+
